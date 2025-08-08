@@ -1,0 +1,33 @@
+
+[
+  {
+    "name": "ABOUT ME",
+    "url": "https://mrs123.netlify.app/",
+    "icon": "LuUserRound"
+  },
+  {
+    "name": "LINKED IN",
+    "url": "https://www.linkedin.com/in/mamunur-rashid-sohag-659240256/",
+    "icon": "FaLinkedinIn"
+  },
+  {
+    "name": "GITHUB",
+    "url": "https://github.com/sohagannamA",
+    "icon": "LuGithub"
+  },
+  {
+    "name": "LEET CODE",
+    "url": "https://leetcode.com/u/reset_1/",
+    "icon": "TbBrandLeetcode"
+  },
+  {
+    "name": "MRSLAB",
+    "url": "https://mrslab123.netlify.app/",
+    "icon": "RiImageLine"
+  },
+  {
+    "name": "MRSDOC",
+    "url": "",
+    "icon": "IoDocumentOutline"
+  }
+]
